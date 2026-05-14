@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A birthday surprise for Rupal">
+  <title>Happy Birthday Rupal</title>
+  <link rel="icon" href="assets/favicon.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-step="start">
+  <audio id="birthdaySong" loop preload="auto">
+    <source src="assets/hbd.mp3" type="audio/mpeg">
+  </audio>
+
+  <canvas id="confettiCanvas" aria-hidden="true"></canvas>
+  <canvas id="fireworkCanvas" aria-hidden="true"></canvas>
+
+  <main class="stage" aria-live="polite">
+    <section class="secret-intro" aria-label="Start screen">
+    </section>
+
+    <div class="sky" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span>
+      <span></span><span></span><span></span><span></span><span></span>
+    </div>
+
+    <section class="lights" aria-label="Party lights">
+      <img src="assets/bulb_yellow.png" alt="">
+      <img src="assets/bulb_red.png" alt="">
+      <img src="assets/bulb_blue.png" alt="">
+      <img src="assets/bulb_green.png" alt="">
+      <img src="assets/bulb_pink.png" alt="">
+      <img src="assets/bulb_orange.png" alt="">
+    </section>
+
+    <img class="balloon-border" src="assets/Balloon-Border.png" alt="">
+
+    <section class="hero" aria-label="Birthday greeting">
+      <p class="eyebrow">A little birthday room for</p>
+      <h1>Rupal</h1>
+      <p class="subtitle">One click at a time, because a proper celebration deserves a tiny bit of ceremony.</p>
+    </section>
+
+    <img class="banner" src="assets/banner.png" alt="Happy birthday banner">
+
+    <section class="letter-balloons" aria-label="Rupal birthday balloons">
+      <div class="balloon" style="--x: 10%; --delay: 0s;"><img src="assets/b1.png" alt=""><span>R</span></div>
+      <div class="balloon" style="--x: 27%; --delay: .4s;"><img src="assets/b2.png" alt=""><span>U</span></div>
+      <div class="balloon" style="--x: 44%; --delay: .8s;"><img src="assets/b3.png" alt=""><span>P</span></div>
+      <div class="balloon" style="--x: 61%; --delay: 1.2s;"><img src="assets/b4.png" alt=""><span>A</span></div>
+      <div class="balloon" style="--x: 78%; --delay: 1.6s;"><img src="assets/b5.png" alt=""><span>L</span></div>
+    </section>
+
+    <section class="cake-scene" aria-label="Birthday cake">
+      <div class="cake">
+        <div class="plate"></div>
+        <div class="layer layer-bottom"></div>
+        <div class="layer layer-middle"></div>
+        <div class="layer layer-top"></div>
+        <div class="icing"></div>
+        <div class="drip drip-one"></div>
+        <div class="drip drip-two"></div>
+        <div class="drip drip-three"></div>
+        <div class="candle">
+          <div class="flame"></div>
+        </div>
+      </div>
+      <p>Make a wish, Rupal.</p>
+    </section>
+
+    <section class="photo-memory" aria-label="Rupal photo memory">
+      <img class="memory-flower flower-one" src="assets/decorate-flower.png" alt="">
+      <img class="memory-flower flower-two" src="assets/decorate-flower.png" alt="">
+      <img class="memory-balloon memory-balloon-one" src="assets/soft-balloon-1.png" alt="">
+      <img class="memory-balloon memory-balloon-two" src="assets/soft-balloon-2.png" alt="">
+      <div class="photo-card">
+        <img class="party-hat" src="assets/party-hat.png" alt="">
+        <img class="portrait" src="assets/rupal-photo.jpg" alt="Rupal">
+        <div class="photo-name">
+          <img src="assets/heart.png" alt="">
+          <span>Rupal</span>
+          <img src="assets/heart.png" alt="">
+        </div>
+      </div>
+      <div class="letter-card">
+        <img class="love-script" src="assets/love.png" alt="">
+        <img class="heart-letter" src="assets/heart-letter.png" alt="">
+        <p>This part is for the pictures, the little details, and the soft birthday-card feeling.</p>
+      </div>
+      <img class="smiley" src="assets/smiley-icon.png" alt="">
+    </section>
+
+    <section class="wish-panel" aria-label="Birthday wish">
+      <div class="countdown" aria-hidden="true">
+        <span>3</span><span>2</span><span>1</span>
+      </div>
+      <h2>Happy Birthday, Rupal!</h2>
+      <p>May this year bring you the kind of happiness that shows up in small ordinary moments, big brave plans, and every laugh that catches you by surprise.</p>
+    </section>
+
+    <section class="note" aria-label="Birthday note">
+      <p>Today is not just another day.</p>
+      <p>It is the day the world got a little more Rupal in it.</p>
+      <p>That feels worth decorating, lighting up, and celebrating properly.</p>
+      <p>Thank you for being the kind of friend people feel lucky to know.</p>
+      <p>May your next chapter be soft where you need rest, bright where you need courage, and full of reasons to smile.</p>
+      <p><strong>Happy birthday, Rupal.</strong></p>
+    </section>
+  </main>
+
+  <nav class="controls" aria-label="Birthday controls">
+    <div class="progress" aria-hidden="true">
+      <span class="active"></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <button id="actionButton" type="button">Start</button>
+    <button id="replayButton" type="button">Replay</button>
+  </nav>
+
+  <script src="script.js"></script>
+</body>
+</html>
